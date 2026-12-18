@@ -1,0 +1,37 @@
+# Время PvP-режима в секундах
+pvp-time: 15
+
+# Убивать ли игрока при выходе во время PvP
+kill-on-quit: true
+
+# Отключать ли флай и креатив при входе в PvP
+disable-fly: true
+disable-creative: true
+
+# Список материалов (спецпредметов), при использовании (ПКМ) которых дается PvP-режим
+special-items:
+  - NETHERITE_SCRAP
+  - ENDER_PEARL
+  - CHORUS_FRUIT
+  - ENCHANTED_GOLDEN_APPLE
+  - GOLDEN_APPLE
+  - FIREWORK_ROCKET
+  - PAPER
+  - SUGAR
+  - ENDER_EYE
+
+# Команды, которые МОЖНО использовать во время PvP (остальные запрещены)
+allowed-commands:
+  - msg
+  - r
+  - tell
+  - m
+  - w
+  - clan
+
+messages:
+  enter-pvp: "&#FF0055[⚔] &fВы вошли в &#FF0055режим боя&f! Не выходите с сервера (&#FFAA00%time% сек.&f)."
+  exit-pvp: "&#00FF80[✔] &fВы вышли из режима боя! Теперь можно использовать команды."
+  command-blocked: "&#FF0055[✖] &cКоманды запрещены во время боя! Осталось: &#FFAA00%time% сек."
+  quit-broadcast: "&#FF0055[☠] &fИгрок &#FFAA00%player% &fвышел во время боя и потерял все вещи!"
+  actionbar: "&#FF0055⚔ Режим боя: &#FFAA00%time% сек. &8| &fКоманды отключены"
