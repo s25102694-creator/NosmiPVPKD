@@ -1,0 +1,16 @@
+name: NosmiPVPKD
+version: 1.0
+main: ru.nosmiworld.NosmiPVPKD
+api-version: '1.21'
+author: Nosmiworld
+commands:
+  nosmipvpkd:
+    description: Управление плагином NosmiPVPKD
+    permission: nosmipvpkd.admin
+permissions:
+  nosmipvpkd.bypass:
+    description: Обход ограничений в PvP-режиме
+    default: op
+  nosmipvpkd.admin:
+    description: Перезагрузка плагина
+    default: op
